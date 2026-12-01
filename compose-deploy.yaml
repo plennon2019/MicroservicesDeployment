@@ -1,6 +1,6 @@
 services:
   catalog:
-    image: ghcr.io/username/cicd1-catalog-service:lab8
+    image: ghcr.io/plennon2019/cicd1_lab7_cat:lab8
     ports:
       - "8081:8081"
     environment:
